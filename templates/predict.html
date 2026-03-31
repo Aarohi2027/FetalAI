@@ -1,0 +1,67 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="container mt-4 mb-5">
+    <h2 class="text-center mb-4">Fetal Health Prediction</h2>
+
+    <form action="/predict" method="post">
+
+        <div class="row">
+
+            <!-- LEFT COLUMN -->
+            <div class="col-md-6">
+
+                <input class="form-control mb-2" name="baseline_value" placeholder="Baseline Value" required>
+
+                <input class="form-control mb-2" name="accelerations" placeholder="Accelerations" required>
+
+                <input class="form-control mb-2" name="fetal_movement" placeholder="Fetal Movement" required>
+
+                <input class="form-control mb-2" name="uterine_contractions" placeholder="Uterine Contractions" required>
+
+                <input class="form-control mb-2" name="light_decelerations" placeholder="Light Decelerations" required>
+
+                <input class="form-control mb-2" name="severe_decelerations" placeholder="Severe Decelerations" required>
+
+                <input class="form-control mb-2" name="prolongued_decelerations" placeholder="Prolongued Decelerations" required>
+
+                <input class="form-control mb-2" name="abnormal_short_term_variability" placeholder="Abnormal Short Term Variability" required>
+
+                <input class="form-control mb-2" name="mean_value_of_short_term_variability" placeholder="Mean Short Term Variability" required>
+
+                <input class="form-control mb-2" name="percentage_long_term_variability" placeholder="Long Term Variability %" required>
+
+            </div>
+
+            <!-- RIGHT COLUMN -->
+            <div class="col-md-6">
+
+                <input class="form-control mb-2" name="mean_long_term_variability" placeholder="Mean Long Term Variability" required>
+
+                <input class="form-control mb-2" name="histogram_width" placeholder="Histogram Width" required>
+
+                <input class="form-control mb-2" name="histogram_min" placeholder="Histogram Min" required>
+
+                <input class="form-control mb-2" name="histogram_max" placeholder="Histogram Max" required>
+
+                <input class="form-control mb-2" name="histogram_peaks" placeholder="Histogram Peaks" required>
+
+                <input class="form-control mb-2" name="histogram_zeroes" placeholder="Histogram Zeroes" required>
+
+                <input class="form-control mb-2" name="histogram_mode" placeholder="Histogram Mode" required>
+
+                <input class="form-control mb-2" name="histogram_mean" placeholder="Histogram Mean" required>
+
+                <input class="form-control mb-2" name="histogram_median" placeholder="Histogram Median" required>
+
+            </div>
+
+        </div>
+
+        <button class="btn btn-success w-100 mt-3">Predict</button>
+
+    </form>
+</div>
+
+{% endblock %}

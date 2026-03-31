@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="container text-center mt-5">
+    <h2>Prediction Result</h2>
+    <h3 class="mt-4">{{ prediction_text }}</h3>
+
+    <a href="/predict" class="btn btn-primary mt-3">Try Again</a>
+</div>
+
+{% endblock %}

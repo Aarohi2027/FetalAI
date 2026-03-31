@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<style>
+body {
+    background: url("{{ url_for('static', filename='images/mother2.jpeg') }}") no-repeat center center;
+    background-size: cover;
+    min-height: 100vh;
+    color: white;
+}
+
+/* Overlay */
+.overlay {
+    background: rgba(0, 0, 0, 0.6);
+    min-height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+</style>
+
+<div class="overlay">
+    <div>
+        <h1>FetalAI</h1>
+        <p>AI-based fetal health prediction system</p>
+        <a href="/predict" class="btn btn-primary">Get Started</a>
+    </div>
+</div>
+
+{% endblock %}
